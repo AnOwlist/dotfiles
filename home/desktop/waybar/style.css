@@ -39,6 +39,16 @@ tooltip label {
   border-radius: 4px;
 }
 
+/* Waybar's `spacing` is applied inside each module group only, not between
+   the groups, so the left group can touch the centered clock card. */
+.modules-left {
+  margin-right: 6px;
+}
+
+.modules-right {
+  margin-left: 6px;
+}
+
 #custom-launcher,
 #custom-wf-recorder {
   font-size: 20px;
