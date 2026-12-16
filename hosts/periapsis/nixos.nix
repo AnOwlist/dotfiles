@@ -42,6 +42,7 @@ in
       efi.canTouchEfiVariables = true;
       grub = {
         enable = true;
+        configurationLimit = 5;
         device = "nodev";
         efiSupport = true;
         useOSProber = true;
@@ -80,15 +81,19 @@ in
       "root"
       username
     ];
+    # base.nix mkForce overrides the substituters set by the niri-flake module,
+    # so the fork's cache has to be declared here to take effect.
     extra-substituters = [
       "https://yadokani389.cachix.org"
       "https://oxalica.cachix.org"
       "https://kanaemi.cachix.org"
+      "https://niri-epireyn.cachix.org"
     ];
     extra-trusted-public-keys = [
       "yadokani389.cachix.org-1:xHw9jijQFNDKlNprHbQpXX6cVOUO4m/n2lBfx6Bq4jg="
       "oxalica.cachix.org-1:h0iRBw6tQD8+51ZvnNEBPbwLR58UD7klauDBWzBdugQ="
       "kanaemi.cachix.org-1:TIkDbHQ6HmPzHQBXdOVhLSTff2LiCWJOJhKdIUWC238="
+      "niri-epireyn.cachix.org-1:tlVyFN7CtsDT+ZcLPS+ekFWeT1X6X4OqvWqbBMyIzFA="
     ];
   };
 
