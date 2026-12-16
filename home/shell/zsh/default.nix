@@ -25,6 +25,15 @@ in
       enableZshIntegration = true;
     };
 
+    atuin = {
+      enable = true;
+      enableZshIntegration = true;
+      flags = [ "--disable-ai" ];
+      settings = {
+        auto_sync = false;
+      };
+    };
+
     zsh = {
       enable = true;
       oh-my-zsh = {
@@ -52,6 +61,7 @@ in
       };
 
       autosuggestion.enable = true;
+      history.extended = true;
       enableCompletion = true;
       syntaxHighlighting = {
         enable = true;
