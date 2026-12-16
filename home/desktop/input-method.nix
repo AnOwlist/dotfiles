@@ -77,10 +77,20 @@
       [keys.candidates]
       "ctrl+k" = "@commit-katakana"
 
-      # Leave Ctrl+A to applications when nothing is being composed, so GUI
-      # apps can select all instead of receiving Home from the default remap.
+      # Leave application shortcuts alone when nothing is being composed, so
+      # Ctrl+D keeps its terminal meaning and GUI shortcuts reach applications.
+      [keys.application]
+      "ctrl+m" = "@none"
+
       [keys.application.linux]
       "ctrl+a" = "@none"
+      "ctrl+h" = "@none"
+      "ctrl+d" = "@none"
+      "ctrl+b" = "@none"
+      "ctrl+f" = "@none"
+      "ctrl+e" = "@none"
+      "ctrl+n" = "@none"
+      "ctrl+p" = "@none"
     '';
     "kanaemi/romaji/azik-custom.tsv".text = ''
       l	っ
